@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Poppins', Tahoma, sans-serif;
+  background-color: #fff;
+}
+
+.page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  border-top: 5vh solid #133b73;
+  border-bottom: 5vh solid #133b73;
+}
+
+.left-panel {
+  flex: 57;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 10%;
+  color: white;
+  background:
+    linear-gradient(to bottom, rgba(175, 125, 155, 0.55), rgba(70, 80, 150, 0.55)),
+    url("https://i0.wp.com/southeastasiainfra.com/wp-content/uploads/2024/06/MRT7-scaled.jpeg?fit=2560%2C1707&ssl=1") left center / cover no-repeat;
+  background-color: #7a6a8a;
+}
+
+.left-panel h1 {
+  margin: 0 0 1vh;
+  font-size: clamp(32px, 3.85vw, 90px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.left-panel .subtitle {
+  margin: 0 0 2vh;
+  font-size: clamp(16px, 1.8vw, 40px);
+  font-weight: 300;
+}
+
+.left-panel .tagline {
+  margin: 0;
+  font-size: clamp(13px, 1.25vw, 28px);
+  font-style: italic;
+  font-weight: 700;
+}
+
+.right-panel {
+  flex: 43;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  background: white;
+}
+
+.login-box {
+  width: 80%;
+  max-width: 480px;
+  padding: 0;
+  background: white;
+  text-align: left;
+}
+
+.login-box h2 {
+  display: none;
+}
+
+.login-box .welcome {
+  margin: 0 0 1.5vh;
+  font-size: clamp(26px, 2.3vw, 52px);
+  font-weight: 700;
+  color: black;
+}
+
+.signup-text {
+  margin: 0 0 4vh;
+  font-size: clamp(13px, 0.95vw, 20px);
+  color: #444;
+}
+
+.signup-text a,
+.forgot a {
+  color: black;
+  font-weight: 700;
+}
+
+.login-box input {
+  display: block;
+  width: 100%;
+  height: clamp(46px, 6.4vh, 90px);
+  margin: 0 0 3vh;
+  padding: 0 16px;
+  border: 2px solid black;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: clamp(15px, 1.15vw, 24px);
+}
+
+.login-box input#password {
+  margin-bottom: 3vh;
+}
+
+.login-box input::placeholder {
+  color: #b5b5b5;
+}
+
+.login-box button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: clamp(46px, 5.6vh, 80px);
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: #931a12;
+  color: white;
+  font-family: inherit;
+  font-size: clamp(15px, 1.3vw, 28px);
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #7a140e;
+}
+
+.login-box .google-btn {
+  margin-top: 1.5vh;
+  background: white;
+  color: #555;
+  border: 2px solid #b0b0b0;
+  font-weight: 600;
+}
+
+.login-box .google-btn:hover {
+  background: #f2f2f2;
+}
+
+.forgot {
+  margin: 3vh 0 0;
+  text-align: center;
+  font-size: clamp(13px, 0.95vw, 20px);
+  color: #aaa;
+}
+
+.message {
+  margin-top: 2vh;
+  text-align: center;
+  color: red;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .page {
+    flex-direction: column;
+    border-top-width: 16px;
+    border-bottom-width: 16px;
+  }
+
+  .left-panel {
+    flex: none;
+    padding: 36px 24px;
+    text-align: center;
+    background-position: center;
+  }
+
+  .right-panel {
+    flex: 1;
+    padding: 32px 20px;
+    align-items: flex-start;
+  }
+
+  .login-box {
+    width: 100%;
+  }
+
+  .signup-text {
+    margin-bottom: 24px;
+  }
+
+  .login-box input {
+    height: 48px;
+    margin-bottom: 18px;
+    font-size: 16px; /
+  }
+
+  .login-box input#password {
+    margin-bottom: 24px;
+  }
+
+  .login-box button {
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .login-box .google-btn {
+    margin-top: 12px;
+  }
+
+  .forgot {
+    margin-top: 24px;
+  }
+}
