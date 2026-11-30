@@ -1,7 +1,7 @@
 body {
   background: #F1FAEE;
   background-image: linear-gradient(rgba(240,248,240,0.55), rgba(240,248,240,0.55)),
-    url("images/qc.png");
+    url("qc.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
