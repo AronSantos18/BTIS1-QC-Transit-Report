@@ -16,6 +16,10 @@ body {
 .header {
   background: #1B3A57;
 }
+.navbar .nav-link.active {
+    color: #87CEEB !important;
+    font-weight: bold;
+}
 
 .header .navbar-brand,
 .header .nav-link{
