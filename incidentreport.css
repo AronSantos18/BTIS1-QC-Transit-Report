@@ -5,7 +5,11 @@ body {
   display: flex;
   flex-direction: column;
   background: #F1FAEE;
-  background-image: linear-gradient(rgba(240,248,240,0.55), rgba(240,248,240,0.55)),
+  background:
+    linear-gradient(
+      rgba(240,248,240,0.55),
+      rgba(240,248,240,0.55)
+    ),
     url("qc.png");
   background-size: cover;
   background-position: center;
