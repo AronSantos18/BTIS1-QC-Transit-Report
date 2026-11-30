@@ -35,6 +35,10 @@ footer,
 .header .nav-link {
   text-decoration: underline;
 }
+.navbar .nav-link.active {
+    color: #87CEEB !important;
+    font-weight: bold;
+}
 
 .header .nav-link:hover {
   color: #A8DADC;
