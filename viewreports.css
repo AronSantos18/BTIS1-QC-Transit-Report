@@ -42,8 +42,8 @@ body {
 }
 .nav-link:hover,
 .nav-link.active {
-  color: #ffffff;
-  font-weight: bold;
+  color: #87CEEB !important;
+    font-weight: bold;
 }
 
 .back-reports {
