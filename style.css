@@ -1,34 +1,26 @@
 body {
   background: #F1FAEE;
+  background-image: linear-gradient(rgba(240,248,240,0.55), rgba(240,248,240,0.55)),
+    url("images/qc.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  min-height: 100vh;
 }
 .header {
   background: #1B3A57;
 }
 .header .navbar-brand,
-.header .nav-link,
-.header .bi-bell {
+.header .nav-link{
   color: #F1FAEE;
-}
-
-.header .bi-bell {
-  display: none;
 }
 .header .nav-link {
   text-decoration: underline;
 }
 .header .nav-link:hover {
   color: #A8DADC;
-}
-.logo-box {
-  width: 45px;
-  height: 45px;
-  border: 3px solid #F1FAEE;
-}
-.profile {
-  width: 40px;
-  height: 40px;
-  border: 2px solid #F1FAEE;
-  border-radius: 50%;
 }
 .title {
   font-size: 4rem;
@@ -65,7 +57,6 @@ body {
   background: #1B3A57;
 
 }
-
 .box.btn-danger {
     background-color: #dc3545;
     border-color: #dc3545;
