@@ -7,6 +7,7 @@
     <title>Submit an Incident</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="incidentreport.css">
 </head>
@@ -46,13 +47,14 @@
 </nav>
 
   <body>
-   
-    <h1 id="submitanincident"> Submit an Incident</h1>
+   <div class="panel">
+
+    <h1 id="submitanincident"> Report an Incident</h1>
 
     <div class="forms">
         <div class="left">
         <!-- What Happened?-->
-        <label class="labeltext" for="incident-type">What Happened?</label>
+        <label class="labeltext" for="incident-type">What Happened</label>
         <select id="selection-type" name="incident-type" required>
           <option value="" disabled selected>Select Incident Type...</option>
 
@@ -75,29 +77,190 @@
         <br>
 
         <!-- Transportation Type -->
-        <label class="labeltext" for="vehicle-type">Form of Transportation</label>
-          <select id="selection-type" name="vehicle-type" required>
-            <option value="" disabled selected>Select Transportation...</option>
-            <option value="bus">Bus</option>
-            <option value="jeepney">Jeepney</option>
-            <option value="train">Train</option>
-            <option value="taxi">Taxi </option>
-            <option value="tricycle">Tricycle</option>
-            <option value="UV">UV Express</option>
-            <option value="Transportation Service">Online-Enabled Transportation Service (Grab, Angkas, Indrive, etc...)</option>
-            <option value="walking"> None (Walking) </option>
-          </select>
+        <label class="labeltext" for="transportation">Form Of Transportation</label>
+        <select id="transportation" name="vehicle-type" required>
+          <option value="" disabled selected>Select Transportation...</option>
+          <option value="bus">Bus</option>
+          <option value="jeepney">Jeepney</option>
+          <option value="train">Train</option>
+          <option value="taxi">Taxi</option>
+          <option value="tricycle">Tricycle</option>
+          <option value="UV">UV Express</option>
+          <option value="Transportation Service">Online-Enabled Transportation Service (Grab, Angkas, Indrive, etc...)</option>
+          <option value="walking">None (Walking)</option>
+        </select>
           
 
           <!-- Location -->
-        <label class="labeltext" for="location"> Location of Incident </label></label>
-          <select id="selection-type" name="location" required>
+        <label class="labeltext" for="location"> Location Of Incident </label>
+          <select id="location" name="location" required>
             <option value="" disabled selected>Select Location...</option>
+            <option value ="unsure"> I Don't Know </option>
+    
+            <optgroup label="District 1">
+              <option value="alicia">Alicia</option>
+              <option value="bagong-pag-asa">Bagong Pag-asa</option>
+              <option value="bahay-toro">Bahay Toro</option>
+              <option value="balingasa">Balingasa</option>
+              <option value="bungad">Bungad</option>
+              <option value="damar">Damar</option>
+              <option value="damayan">Damayan</option>
+              <option value="del-monte">Del Monte</option>
+              <option value="katipunan">Katipunan</option>
+              <option value="lourdes">Lourdes</option>
+              <option value="maharlika">Maharlika</option>
+              <option value="manresa">Manresa</option>
+              <option value="mariblo">Mariblo</option>
+              <option value="masambong">Masambong</option>
+              <option value="ns-amoranto">N.S. Amoranto (Gintong Silahis)</option>
+              <option value="nayong-kanluran">Nayong Kanluran</option>
+              <option value="paang-bundok">Paang Bundok</option>
+              <option value="pag-ibig-sa-nayon">Pag-ibig sa Nayon</option>
+              <option value="paltok">Paltok</option>
+              <option value="paraiso">Paraiso</option>
+              <option value="phil-am">Phil-Am</option>
+              <option value="project-6">Project 6</option>
+              <option value="ramon-magsaysay">Ramon Magsaysay</option>
+              <option value="saint-peter">Saint Peter</option>
+              <option value="salvacion">Salvacion</option>
+              <option value="san-antonio">San Antonio</option>
+              <option value="san-isidro-labrador">San Isidro Labrador</option>
+              <option value="san-jose">San Jose</option>
+              <option value="santa-cruz">Santa Cruz</option>
+              <option value="santa-teresita">Santa Teresita</option>
+              <option value="sto-cristo">Sto. Cristo</option>
+              <option value="santo-domingo">Santo Domingo (Matalahib)</option>
+              <option value="siena">Siena</option>
+              <option value="talayan">Talayan</option>
+              <option value="vasra">Vasra</option>
+              <option value="veterans-village">Veterans Village</option>
+              <option value="west-triangle">West Triangle</option>
+            </optgroup>
+
+            <optgroup label="District 2">
+              <option value="bagong-silangan">Bagong Silangan</option>
+              <option value="batasan-hills">Batasan Hills</option>
+              <option value="commonwealth">Commonwealth</option>
+              <option value="holy-spirit">Holy Spirit</option>
+              <option value="payatas">Payatas</option>
+            </optgroup>
+
+            <optgroup label="District 3">
+              <option value="amihan">Amihan</option>
+              <option value="bagumbayan">Bagumbayan</option>
+              <option value="bagumbuhay">Bagumbuhay</option>
+              <option value="bayanihan">Bayanihan</option>
+              <option value="blue-ridge-a">Blue Ridge A</option>
+              <option value="blue-ridge-b">Blue Ridge B</option>
+              <option value="camp-aguinaldo">Camp Aguinaldo</option>
+              <option value="claro">Claro (Quirino 3-B)</option>
+              <option value="dioquino-zobel">Dioquino Zobel</option>
+              <option value="duyan-duyan">Duyan-duyan</option>
+              <option value="e-rodriguez">E. Rodriguez</option>
+              <option value="east-kamias">East Kamias</option>
+              <option value="escopa-1">Escopa I</option>
+              <option value="escopa-2">Escopa II</option>
+              <option value="escopa-3">Escopa III</option>
+              <option value="escopa-4">Escopa IV</option>
+              <option value="libis">Libis</option>
+              <option value="loyola-heights">Loyola Heights</option>
+              <option value="mangga">Mangga</option>
+              <option value="marilag">Marilag</option>
+              <option value="masagana">Masagana</option>
+              <option value="matandang-balara">Matandang Balara</option>
+              <option value="milagrosa">Milagrosa</option>
+              <option value="pansol">Pansol</option>
+              <option value="quirino-2-a">Quirino 2-A</option>
+              <option value="quirino-2-b">Quirino 2-B</option>
+              <option value="quirino-2-c">Quirino 2-C</option>
+              <option value="quirino-3-a">Quirino 3-A</option>
+              <option value="st-ignatius">St. Ignatius</option>
+              <option value="san-roque">San Roque</option>
+              <option value="silangan">Silangan</option>
+              <option value="socorro">Socorro</option>
+              <option value="tagumpay">Tagumpay</option>
+              <option value="ugong-norte">Ugong Norte</option>
+              <option value="villa-maria-clara">Villa Maria Clara</option>
+              <option value="west-kamias">West Kamias</option>
+              <option value="white-plains">White Plains</option>
+            </optgroup>
+
+            <optgroup label="District 4">
+              <option value="bagong-lipunan-ng-crame">Bagong Lipunan ng Crame</option>
+              <option value="botocan">Botocan</option>
+              <option value="central">Central</option>
+              <option value="damayang-lagi">Damayang Lagi</option>
+              <option value="don-manuel">Don Manuel</option>
+              <option value="dona-aurora">Doña Aurora</option>
+              <option value="dona-imelda">Doña Imelda</option>
+              <option value="dona-josefa">Doña Josefa</option>
+              <option value="horseshoe">Horseshoe</option>
+              <option value="immaculate-concepcion">Immaculate Concepcion</option>
+              <option value="kalusugan">Kalusugan</option>
+              <option value="kamuning">Kamuning</option>
+              <option value="kaunlaran">Kaunlaran</option>
+              <option value="kristong-hari">Kristong Hari</option>
+              <option value="krus-na-ligas">Krus na Ligas</option>
+              <option value="laging-handa">Laging Handa</option>
+              <option value="malaya">Malaya</option>
+              <option value="mariana">Mariana</option>
+              <option value="obrero">Obrero</option>
+              <option value="old-capitol-site">Old Capitol Site</option>
+              <option value="paligsahan">Paligsahan</option>
+              <option value="pinagkaisahan">Pinagkaisahan</option>
+              <option value="pinyahan">Pinyahan</option>
+              <option value="roxas">Roxas</option>
+              <option value="sacred-heart">Sacred Heart</option>
+              <option value="san-isidro-galas">San Isidro Galas</option>
+              <option value="san-martin-de-porres">San Martin de Porres</option>
+              <option value="san-vicente">San Vicente</option>
+              <option value="santol">Santol</option>
+              <option value="sikatuna-village">Sikatuna Village</option>
+              <option value="south-triangle">South Triangle</option>
+              <option value="santo-nino">Santo Niño</option>
+              <option value="tatalon">Tatalon</option>
+              <option value="teachers-village-east">Teacher's Village East</option>
+              <option value="teachers-village-west">Teacher's Village West</option>
+              <option value="up-campus">U.P. Campus</option>
+              <option value="up-village">U.P. Village</option>
+              <option value="valencia">Valencia</option>
+            </optgroup>
+
+            <optgroup label="District 5">
+              <option value="bagbag">Bagbag</option>
+              <option value="capri">Capri</option>
+              <option value="fairview">Fairview</option>
+              <option value="gulod">Gulod</option>
+              <option value="greater-lagro">Greater Lagro</option>
+              <option value="kaligayahan">Kaligayahan</option>
+              <option value="nagkaisang-nayon">Nagkaisang Nayon</option>
+              <option value="north-fairview">North Fairview</option>
+              <option value="novaliches-proper">Novaliches Proper</option>
+              <option value="pasong-putik-proper">Pasong Putik Proper</option>
+              <option value="san-agustin">San Agustin</option>
+              <option value="san-bartolome">San Bartolome</option>
+              <option value="sta-lucia">Sta. Lucia</option>
+              <option value="sta-monica">Sta. Monica</option>
+            </optgroup>
+
+            <optgroup label="District 6">
+              <option value="apolonio-samson">Apolonio Samson</option>
+              <option value="baesa">Baesa</option>
+              <option value="balon-bato">Balon-Bato</option>
+              <option value="culiat">Culiat</option>
+              <option value="new-era">New Era</option>
+              <option value="pasong-tamo">Pasong Tamo</option>
+              <option value="sangandaan">Sangandaan</option>
+              <option value="sauyo">Sauyo</option>
+              <option value="talipapa">Talipapa</option>
+              <option value="tandang-sora">Tandang Sora</option>
+              <option value="unang-sigaw">Unang Sigaw</option>
+            </optgroup>
         </select>
 
         <!-- Date and Time -->
         <form>
-        <label class="labeltext" for="date_time">Date and Time of Incident</label>
+        <label class="labeltext" for="date_time">Date and Time Of Incident</label>
         <br>
         <input type="datetime-local" name="date_time"  id="selection-type">
         </div>
@@ -108,22 +271,31 @@
         <label class="labeltext" for="photo_evidence">Photo Evidence</label>
         <br>
         <input type="file" id="photo" name="photo">
+        <div class="nophoto">
+          <input type="checkbox" id="no-photo" name="no-photo">
+          <label for="no-photo">no photo available</label>
+        </div>
 
         <!-- Photo Evidence -->
         <form>
-        <label class="labeltext" for="photo_evidence">Description Of Incident</label>
-        <br>
+        <label class="labeltext" for="photo_evidence">Describe What Happened</label>
+    
         ​<textarea class="labeltext" rows="10" cols="50"></textarea>
 
-        <!-- Submit -->
+    </div>
+      <!-- Submit -->
         <form>
         <br>
-        <button class="submit"> Submit </button>
+        <div class="submit-wrap">
+          <button class="submit"> submit report </button>
         </div>
-    </div>
+        </div>
+
+   </div>
   
    <div class="bottom-box"> </div>
 
    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="incidentreport.js"></script>
   </body>
 </html>

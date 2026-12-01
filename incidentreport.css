@@ -4,20 +4,19 @@ body {
   background: #F1FAEE;
   display: flex;
   flex-direction: column;
-  background: #F1FAEE;
   background:
     linear-gradient(
-      rgba(240,248,240,0.55),
-      rgba(240,248,240,0.55)
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.55)
     ),
-    url("qc.png");
+    url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  margin: 0;
   min-height: 100vh;
 }
+
 .header {
   background: #1B3A57;
 }
@@ -34,78 +33,95 @@ body {
 .header .nav-link:hover {
   color: #A8DADC;
 }
+
 .title {
   color: #5C6AC4;
 }
+
 #submitanincident {
   text-align: center;
-  font-family: 'Varela Round', sans-serif;
-  padding: 30px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  padding: 25px 20px 0;
+  margin: 50px 0 0;
 }
 
 .labeltext {
-  font-family: 'Varela Round', sans-serif;
-  font-size: 25px;
-  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
   display: block;
+  margin-bottom: 6px;
 }
 
-select#selection-type, 
+select,
 input[type="datetime-local"] {
-  width: 100%;           
-  max-width: 500px;      
-  font-size: 18px;        
-  padding: 12px 16px;    
-  border-radius: 8px;    
-  border: 2px solid #333;
-  margin-top: 20px;
-  margin-bottom: 30px;
-  box-sizing: border-box; 
+  width: 100%;
+  max-width: 100%;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  border: 2px solid #000;
+  background: #fff;
+  margin-top: 4px;
+  margin-bottom: 32px;
+  box-sizing: border-box;
+}
+
+input[type="file"] {
+  font-size: 0;
 }
 
 input[type="file"]::file-selector-button {
-  background-color: #9B1B30;
-  color: white;
-  border: none;
-  padding: 20px 50px;
-  border-radius: 5px;
-  margin-bottom: 30px;
+  background-color: #fff;
+  color: #B71C26;
+  border: 2px solid #B71C26;
+  padding: 14px 60px;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  font-size: 16px;
   cursor: pointer;
-  font-family: 'Varela Round', sans-serif;
+  font-family: 'Poppins', sans-serif;
   transition: background-color 0.3s;
 }
 
 input[type="file"]::file-selector-button:hover {
-  background-color: #7a1525;
+  background-color: #fbeaea;
 }
 
 textarea {
-  width: 100%;           
-  max-width: 500px;      
-  font-size: 18px;        
-  padding: 12px 10px;    
-  border-radius: 8px;    
-  border: 2px solid #333;
-  margin-top: 5px;
-  margin-bottom: 30px;
-  box-sizing: border-box; 
+  width: 100%;
+  max-width: 100%;
+  flex: 1;
+  min-height: 360px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 2px solid #000;
+  margin-top: 4px;
+  margin-bottom: 32px;
+  box-sizing: border-box;
 }
 
 .submit {
-  background-color: #9B1B30;
+  display: block;
+  margin: 10px auto 40px;
+  background-color: #B71C26;
   color: white;
   border: none;
-  padding: 20px 100px;
-  border-radius: 100px;
-  margin-bottom: 30px;
+  padding: 18px 90px;
+  border-radius: 10px;
   cursor: pointer;
-  font-family: 'Varela Round', sans-serif;
-  font-size: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
   transition: background-color 0.3s;
 }
 
 .submit:hover {
-  background-color: #7a1525;
+  background-color: #8f1620;
 }
 
 .grid-container {
@@ -116,29 +132,73 @@ textarea {
 
 .forms {
   display: flex;
-  margin: 100px auto; 
-  padding: 0 5%; 
-  gap: 8vw; 
+  margin: 50px auto 0;
+  padding: 0 6%;
+  column-gap: 5vw;
+  row-gap: 40px;
   justify-content: center;
-  flex-wrap: wrap; 
+  align-items: stretch;
+  flex-wrap: wrap;
 }
 
-.left {
-  float: left;
-}
-
-.right {
-  float: right;
+.left, .right {
+  flex: 1 1 350px;
+  max-width: none;
+  display: flex;
+  flex-direction: column;
 }
 
 .bottom-box {
-  padding: 20px 10px;
+  padding: 16px 10px;
   background-color: #1B3A57;
-  border: 2px solid #1B3A57;
+  border: none;
   width: 100%;
   box-sizing: border-box;
-  margin-top: auto; 
+  margin-top: auto;
 }
+
+.panel {
+  background: #fff;
+  width: 60%;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.nophoto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.nophoto input {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+}
+
+.submit-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  grid-column: 1 / -1;
+}
+
+select.input-error,
+select#location.input-error,
+select#transportation.input-error,
+input[type="datetime-local"].input-error,
+textarea.input-error {
+  border-color: red !important;
+}
+
+input[type="file"].input-error::file-selector-button {
+  border-color: red !important;
+  background-color: #ffe5e5;
+}
+
 
 @media (max-width: 768px) {
   .grid-container {
@@ -150,5 +210,9 @@ textarea {
     margin: 50px 20px;
     padding: 0 10px;
     gap: 20px;
+  }
+
+  .panel {
+    width: 100%;
   }
 }
