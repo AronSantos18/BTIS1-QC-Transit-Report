@@ -260,7 +260,7 @@ nav a:focus-visible {
 .info-row.visible,
 #join.visible {
   opacity: 1;
-  transform: translateX(-40px);
+  transform: translateX(0);
 }
 .faq-section {
     background-color: #edf3f8;
