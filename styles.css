@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: 'Poppins', Tahoma, sans-serif;
+  background-color: #fff;
+}
+
+/* ===== full-screen layout: navy bars on top and bottom ===== */
+.page {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  border-top: 5vh solid #133b73;
+  border-bottom: 5vh solid #133b73;
+}
+
+/* ===== left panel: train photo + tint ===== */
+.left-panel {
+  flex: 57;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 20%;
+  color: white;
+  background:
+    linear-gradient(to bottom, rgba(175, 125, 155, 0.55), rgba(70, 80, 150, 0.55)),
+    url("train.jpg") left center / cover no-repeat;
+  background-color: #7a6a8a; /* fallback if the image is missing */
+}
+
+.left-panel h1 {
+  margin: 0 0 1vh;
+  font-size: clamp(36px, 3.85vw, 90px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.left-panel .subtitle {
+  margin: 0 0 2vh;
+  font-size: clamp(18px, 1.8vw, 40px);
+  font-weight: 300;
+}
+
+.left-panel .tagline {
+  margin: 0;
+  font-size: clamp(13px, 1.25vw, 28px);
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* ===== right panel: form ===== */
+.right-panel {
+  flex: 43;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+.login-box {
+  width: 80%;
+  padding: 0;
+  background: white;
+  text-align: left;
+}
+
+.login-box h2 {
+  display: none; /* "Welcome!" replaces it visually */
+}
+
+.login-box .welcome {
+  margin: 0 0 1.5vh;
+  font-size: clamp(26px, 2.3vw, 52px);
+  font-weight: 700;
+  color: black;
+}
+
+.signup-text {
+  margin: 0 0 4vh;
+  font-size: clamp(12px, 0.95vw, 20px);
+  color: #444;
+}
+
+.signup-text a,
+.forgot a {
+  color: black;
+  font-weight: 700;
+}
+
+.login-box input {
+  display: block;
+  width: 100%;
+  height: clamp(44px, 6.4vh, 90px);
+  margin: 0 0 6.4vh;
+  padding: 0 16px;
+  border: 2px solid black;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: clamp(14px, 1.15vw, 24px);
+}
+
+.login-box input#password {
+  margin-bottom: 4.6vh;
+}
+
+.login-box input::placeholder {
+  color: #b5b5b5;
+}
+
+.login-box button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: clamp(40px, 5.6vh, 80px);
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: #931a12;
+  color: white;
+  font-family: inherit;
+  font-size: clamp(15px, 1.3vw, 28px);
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #7a140e;
+}
+
+.login-box .google-btn {
+  margin-top: 2vh;
+  background: white;
+  color: #555;
+  border: 2px solid #b0b0b0;
+  font-weight: 600;
+}
+
+.login-box .google-btn:hover {
+  background: #f2f2f2;
+}
+
+.forgot {
+  margin: 4.6vh 0 0;
+  text-align: center;
+  font-size: clamp(12px, 0.95vw, 20px);
+  color: #aaa;
+}
+
+.message {
+  margin-top: 2vh;
+  text-align: center;
+  color: red;
+  font-size: 14px;
+}
