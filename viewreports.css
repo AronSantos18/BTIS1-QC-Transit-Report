@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
 body {
   background-color: #f2faef;
   color: #243b55;
@@ -43,7 +45,7 @@ body {
 .nav-link:hover,
 .nav-link.active {
   color: #87CEEB !important;
-    font-weight: bold;
+  font-weight: bold;
 }
 
 .back-reports {
@@ -159,4 +161,395 @@ body {
   background-color: #243b55;
   height: 50px;
   margin-top: 40px;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 29px;
+  font-family: 'Poppins', sans-serif;
+  color: #000000;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png");
+}
+body::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 29px;
+  background-color: #153f78;
+  z-index: 1030;
+}
+
+.row {
+  --bs-secondary-color: #b3b3b3;
+}
+
+/* --- Header / Navbar --- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #153f78;
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.header .navbar-brand,
+.header .nav-link {
+  color: #F1FAEE;
+}
+
+.header .nav-link {
+  text-decoration: underline;
+}
+
+.header .nav-link:hover,
+.header .nav-link.active {
+  color: #f2b544 !important;
+  font-weight: bold;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.arrow {
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+}
+
+.header nav strong {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.header nav a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: underline;
+  text-transform: capitalize;
+  transition: color 0.2s ease;
+}
+
+.header nav a:hover,
+.header nav a:focus-visible {
+  color: #f2b544;
+}
+
+.search-box {
+  height: 26px;
+  font-size: 13px;
+  padding: 2px 10px;
+}
+
+.container-fluid {
+  width: 100%;
+  max-width: 1520px;
+  margin: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.container-fluid.py-3 {
+  padding-top: 24px !important;
+  padding-bottom: 24px !important;
+}
+.container-fluid > .row {
+  --bs-gutter-x: 0;
+}
+@media (min-width: 992px) {
+  .row > .col-lg-6 {
+    width: 59.63%;
+  }
+  .row > .col-lg-5.offset-lg-1 {
+    width: 36.49%;
+    margin-left: 3.88%;
+  }
+}
+
+.row > .col-lg-6 {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 23px 22px 23px 40px;
+  font-size: 15px;
+  line-height: 20.5px;
+  text-align: justify;
+}
+.col-lg-6 > .d-flex {
+  margin-left: -7px;
+}
+.main-image {
+  width: calc(100% - 20px);
+  height: 320px;
+  border: 3px solid #000000;
+  border-radius: 6px;
+  font-size: 0;
+}
+.col-lg-6 > .mt-3 {
+  margin-top: 8px !important;
+  margin-left: -4px;
+}
+.thumb {
+  width: 162px;
+  height: 76px;
+  border: 3px solid #000000;
+  border-radius: 6px;
+  margin-right: 14px;
+  vertical-align: top;
+}
+.col-lg-6 > h2 {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000000;
+  margin: 16px 0 0 !important;
+}
+.col-lg-6 > p {
+  font-size: 15px;
+  line-height: 22.5px;
+  margin-bottom: 5px !important;
+  color: #000000;
+}
+.col-lg-6 > h2 + p {
+  color: #000000 !important;
+}
+.status-badge {
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+.col-lg-6 > h6 {
+  display: inline;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20.5px;
+  margin: 0;
+  color: #000000;
+}
+.col-lg-6 > h6::after {
+  content: ":";
+}
+.col-lg-6 > h6 + p {
+  display: inline;
+  line-height: 20.5px;
+}
+
+.btn-main,
+.btn-outline-main {
+  width: 85px;
+  height: 33px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 400;
+  text-transform: lowercase;
+  color: #b71c2b;
+  background-color: #ffffff;
+  border: 2px solid #b71c2b;
+  border-radius: 12px;
+}
+.btn-main:hover,
+.btn-outline-main:hover {
+  background-color: #b71c2b;
+  color: #ffffff;
+}
+
+.btn-row {
+  display: flex;
+  gap: 18px;
+  margin: 17px 0 0 -1px;
+}
+
+.col-lg-6 .btn-outline-main {
+  position: static;
+  margin: 0;
+}
+
+.status-card {
+  height: 100%;
+  background-color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 26px 44px 36px;
+}
+.status-card h4 {
+  font-size: 25.6px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 3px;
+}
+.status-card > .mt-4 {
+  margin-top: 26px !important;
+}
+.timeline-item {
+  height: 74px;
+  padding-bottom: 0;
+  align-items: flex-start;
+  font-size: 15px;
+  line-height: 22.5px;
+  color: #000000;
+}
+.timeline-item:not(:last-child)::before {
+  left: 11px;
+  top: 24px;
+  height: 50px;
+  width: 2px;
+  background-color: #000000;
+}
+.dot {
+  width: 24px;
+  height: 24px;
+  border: 2.5px solid #000000;
+  background-color: #ffffff;
+  margin-right: 12px;
+}
+.dot.done {
+  background-color: #b71c2b;
+  border-color: #000000;
+  box-shadow: inset 0 0 0 2.5px #ffffff;
+}
+.timeline-item small {
+  display: block;
+  font-size: 11px;
+  line-height: 16px;
+  color: #b3b3b3;
+}
+.timeline-item:nth-child(n+3) small {
+  display: none;
+}
+.status-card > .mt-5 {
+  font-size: 15px;
+  line-height: 22.5px;
+  color: #000000;
+  margin: 12.5px 0 10px -9px !important;
+}
+.map-box {
+  width: calc(100% + 16px);
+  height: 248px;
+  margin-left: -8px;
+  padding: 5px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+  font-size: 0;
+  background: url("https://images.topgear.com.ph/topgear/images/2026/09/23/qcitx-gsis-2-1790127974.webp") center / cover no-repeat content-box, #ffffff;
+}
+
+@media (max-width: 991.98px) {
+  .navbar {
+    height: auto;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    row-gap: 6px;
+  }
+
+  .navbar .navbar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 14px;
+  }
+
+  .search-box {
+    width: auto;
+    flex: 1 1 180px;
+    max-width: 350px;
+    margin-left: 10px;
+    margin-right: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .search-box {
+    width: 100%;
+    flex: 1 1 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 8px;
+  }
+
+  .navbar .navbar-nav {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-top: 4px;
+  }
+
+  .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .row > .col-lg-6 {
+    padding: 20px;
+  }
+
+  .col-lg-6 > .d-flex,
+  .col-lg-6 > .mt-3 {
+    margin-left: 0;
+  }
+
+  .main-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .thumb {
+    width: 90px;
+    height: 60px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+  }
+
+  .col-lg-6 > h2 {
+    font-size: 26px;
+  }
+
+
+
+  .row > .col-lg-5.offset-lg-1 {
+    margin-top: 20px;
+  }
+
+  .status-card {
+    padding: 20px;
+  }
+
+  .status-card > .mt-5 {
+    margin-left: 0 !important;
+  }
+
+  .map-box {
+    width: 100%;
+    height: 200px;
+    margin-left: 0;
+  }
 }
