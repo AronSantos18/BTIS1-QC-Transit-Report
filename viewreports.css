@@ -18,8 +18,8 @@ body {
   padding-bottom: 15px;
 }
 .logo-box {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
   border: 3px solid #ffffff;
   margin-right: 10px;
 }
@@ -35,7 +35,7 @@ body {
   margin-right: 15px;
 }
 .search-box {
-  width: 350px;
+  width: 420px;
   margin-left: 20px;
 }
 .nav-link {
@@ -66,7 +66,7 @@ body {
 
 .main-image {
   width: 100%;
-  height: 350px;
+  height: 420px;
   background-color: #ffffff;
   border: 2px solid #243b55;
   display: flex;
@@ -75,8 +75,8 @@ body {
   color: #777777;
 }
 .thumb {
-  width: 80px;
-  height: 65px;
+  width: 195px;
+  height: 95px;
   background-color: #ffffff;
   border: 2px solid #243b55;
   margin-right: 10px;
@@ -113,7 +113,7 @@ body {
 .status-card {
   background-color: #ffffff;
   border: 2px solid #243b55;
-  padding: 25px;
+  padding: 34px;
 }
 .timeline-item {
   display: flex;
@@ -148,7 +148,7 @@ body {
 }
 .map-box {
   width: 100%;
-  height: 200px;
+  height: 320px;
   background-color: #f2faef;
   border: 2px solid #243b55;
   display: flex;
@@ -170,7 +170,7 @@ body {
   padding-bottom: 29px;
   font-family: 'Poppins', sans-serif;
   color: #000000;
-  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  background-image: linear-gradient(rgba(40, 59, 88, 0.82), rgba(100, 103, 106, 0.82)),
     url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png");
 }
 body::after {
@@ -230,8 +230,8 @@ body::after {
 
 .logo {
   display: block;
-  width: 48px;
-  height: 48px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -261,21 +261,22 @@ body::after {
 }
 
 .search-box {
-  height: 26px;
-  font-size: 13px;
-  padding: 2px 10px;
+  width: 420px;
+  height: 36px;
+  font-size: 14px;
+  padding: 6px 14px;
 }
 
 .container-fluid {
   width: 100%;
-  max-width: 1520px;
+  max-width: 1680px;
   margin: auto;
   padding-left: 24px;
   padding-right: 24px;
 }
 .container-fluid.py-3 {
-  padding-top: 24px !important;
-  padding-bottom: 24px !important;
+  padding-top: 28px !important;
+  padding-bottom: 28px !important;
 }
 .container-fluid > .row {
   --bs-gutter-x: 0;
@@ -294,7 +295,7 @@ body::after {
   position: relative;
   background-color: #ffffff;
   border-radius: 6px;
-  padding: 23px 22px 23px 40px;
+  padding: 32px 32px 32px 44px;
   font-size: 15px;
   line-height: 20.5px;
   text-align: justify;
@@ -303,19 +304,19 @@ body::after {
   margin-left: -7px;
 }
 .main-image {
-  width: calc(100% - 20px);
-  height: 320px;
+  width: 100%;
+  height: 420px;
   border: 3px solid #000000;
   border-radius: 6px;
   font-size: 0;
 }
 .col-lg-6 > .mt-3 {
-  margin-top: 8px !important;
+  margin-top: 12px !important;
   margin-left: -4px;
 }
 .thumb {
-  width: 162px;
-  height: 76px;
+  width: 195px;
+  height: 95px;
   border: 3px solid #000000;
   border-radius: 6px;
   margin-right: 14px;
@@ -326,7 +327,7 @@ body::after {
   font-weight: 800;
   line-height: 1.2;
   color: #000000;
-  margin: 16px 0 0 !important;
+  margin: 18px 0 0 !important;
 }
 .col-lg-6 > p {
   font-size: 15px;
@@ -361,10 +362,10 @@ body::after {
 
 .btn-main,
 .btn-outline-main {
-  width: 85px;
-  height: 33px;
+  width: 110px;
+  height: 40px;
   padding: 0;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 400;
   text-transform: lowercase;
   color: #b71c2b;
@@ -381,7 +382,7 @@ body::after {
 .btn-row {
   display: flex;
   gap: 18px;
-  margin: 17px 0 0 -1px;
+  margin: 20px 0 0 -1px;
 }
 
 .col-lg-6 .btn-outline-main {
@@ -394,7 +395,7 @@ body::after {
   background-color: #ffffff;
   border: 0;
   border-radius: 6px;
-  padding: 26px 44px 36px;
+  padding: 34px 48px 44px;
 }
 .status-card h4 {
   font-size: 25.6px;
@@ -403,10 +404,10 @@ body::after {
   margin-bottom: 3px;
 }
 .status-card > .mt-4 {
-  margin-top: 26px !important;
+  margin-top: 28px !important;
 }
 .timeline-item {
-  height: 74px;
+  height: 78px;
   padding-bottom: 0;
   align-items: flex-start;
   font-size: 15px;
@@ -416,7 +417,7 @@ body::after {
 .timeline-item:not(:last-child)::before {
   left: 11px;
   top: 24px;
-  height: 50px;
+  height: 54px;
   width: 2px;
   background-color: #000000;
 }
@@ -445,11 +446,11 @@ body::after {
   font-size: 15px;
   line-height: 22.5px;
   color: #000000;
-  margin: 12.5px 0 10px -9px !important;
+  margin: 16px 0 12px -9px !important;
 }
 .map-box {
   width: calc(100% + 16px);
-  height: 248px;
+  height: 320px;
   margin-left: -8px;
   padding: 5px;
   border: 3px solid #000000;
@@ -474,8 +475,8 @@ body::after {
 
   .search-box {
     width: auto;
-    flex: 1 1 180px;
-    max-width: 350px;
+    flex: 1 1 220px;
+    max-width: 420px;
     margin-left: 10px;
     margin-right: 12px;
   }
@@ -509,7 +510,7 @@ body::after {
   }
 
   .row > .col-lg-6 {
-    padding: 20px;
+    padding: 24px;
   }
 
   .col-lg-6 > .d-flex,
@@ -519,12 +520,12 @@ body::after {
 
   .main-image {
     width: 100%;
-    height: 220px;
+    height: 280px;
   }
 
   .thumb {
-    width: 90px;
-    height: 60px;
+    width: 115px;
+    height: 75px;
     margin-right: 8px;
     margin-bottom: 8px;
   }
@@ -533,14 +534,12 @@ body::after {
     font-size: 26px;
   }
 
-
-
   .row > .col-lg-5.offset-lg-1 {
     margin-top: 20px;
   }
 
   .status-card {
-    padding: 20px;
+    padding: 24px;
   }
 
   .status-card > .mt-5 {
@@ -549,7 +548,7 @@ body::after {
 
   .map-box {
     width: 100%;
-    height: 200px;
+    height: 250px;
     margin-left: 0;
   }
 }
