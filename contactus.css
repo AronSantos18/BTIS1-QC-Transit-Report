@@ -1,10 +1,12 @@
-* {
+- {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background-color: #ffffff;
+  background:
+    linear-gradient(rgba(239, 239, 239, 0.82), rgba(221, 218, 218, 0.82)),
+    url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png") center / cover no-repeat fixed;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -33,15 +35,6 @@ footer,
   font-weight: bold;
 }
 
-.header .navbar-toggler {
-  border-color: #ffffff;
-  color: #ffffff;
-}
-
-.header .navbar-toggler-icon {
-  filter: brightness(0) invert(1);
-}
-
 footer {
   margin-top: auto;
   flex-shrink: 0;
@@ -51,13 +44,13 @@ footer {
 .split {
   flex: 1;
   display: grid;
-  grid-template-columns: 59.3% 40.7%;
+  grid-template-columns: 70% 30%;
   font-family: 'Poppins', sans-serif;
   color: #000;
 }
 
 .split-left {
-  background: #ffffff;
+  background: transparent;
   padding: 50px 10.5% 30px;
   display: flex;
   flex-direction: column;
@@ -163,7 +156,7 @@ select option {
 }
 
 .split-right {
-  background: linear-gradient(90deg, #A2B0CD 0%, #CFA4A2 100%);
+  background:  linear-gradient(rgba(27, 58, 87, 0.805), rgba(27, 58, 87, 0.45));
   padding: 41px 12.3% 30px;
   display: flex;
   flex-direction: column;
