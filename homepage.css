@@ -1,0 +1,124 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.header {
+  background: #153c77;
+  min-height: 46px;
+}
+
+.navbar .nav-link.active {
+  color: #87CEEB !important;
+  font-weight: bold;
+}
+
+.header .navbar-brand,
+.header .nav-link {
+  color: #F1FAEE;
+}
+
+.header .nav-link {
+  text-decoration: underline;
+}
+
+.header .nav-link:hover {
+  color: #A8DADC;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #1B3A57;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png") center / cover no-repeat;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.hero .title {
+  font-size: clamp(3.5rem, 10vw, 7.5rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+  margin: 0 !important;
+  text-shadow: 5px 4px 0 #6b6b6b;
+}
+
+.hero .subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0.75rem 0 0 !important;
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 320px;
+  height: 220px;
+  margin: 0 auto;
+  padding: 0;
+  background: #fff;
+  border: 3px solid #000;
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 #e4e4e4;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: 400;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.box i {
+  display: block;
+  font-size: 4rem;
+  line-height: 1;
+  color: inherit;
+}
+
+.box:hover {
+  background: #fff;
+  border-color: #000;
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 8px 11px 0 #d8d8d8;
+}
+
+.box.btn-danger {
+  background-color: #b91c27;
+  border-color: #b91c27;
+  color: #fff;
+}
+
+.box.btn-danger:hover {
+  background-color: #a31822;
+  border-color: #a31822;
+  color: #fff;
+}
+
+.footer {
+  background: #153c77;
+  padding: 0 !important;
+  height: 32px;
+}
