@@ -4,182 +4,76 @@
 
 body {
   margin: 0;
-  padding: 0;
-  background-color: #F1FAEE;
-  position: relative;
+  background-color: #ffffff;
   min-height: 100vh;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background-image: url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  opacity: 0.5;
-  z-index: -1;
+  display: flex;
+  flex-direction: column;
 }
 
 footer,
-.sticky {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  height: 62px;
-  padding: 0 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-family: Tahoma, sans-serif;
-  background-color: #1B3A57;
-  border: 2px solid #1B3A57;
+.header {
+  background: #1B3A57;
 }
 
-nav a {
-  color: white;
-  margin-left: 35px;
+.header .navbar-brand,
+.header .nav-link {
+  color: #F1FAEE;
+}
+
+.header .nav-link {
   text-decoration: underline;
-  font-size: 14px;
 }
 
-.arrow {
-  display: inline-block;
-  color: white;
-  font-size: 22px;
+.header .nav-link:hover {
+  color: #A8DADC;
+}
+
+.navbar .nav-link.active {
+  color: #87CEEB !important;
   font-weight: bold;
-  text-decoration: none;
-  margin-right: 15px;
+}
+
+.header .navbar-toggler {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.header .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+footer {
+  margin-top: auto;
+  flex-shrink: 0;
+  height: 30px;
+}
+
+.split {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 59.3% 40.7%;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+}
+
+.split-left {
+  background: #ffffff;
+  padding: 50px 10.5% 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 #contactus {
-  text-align: left;
-  font-family: 'Varela Round', sans-serif;
-  font-size: 44px;
-  padding: 0 5%;
-  margin: 60px auto 0;
-  margin-top: 5px;
-}
-
-#directory {
-  font-family: 'Varela Round', sans-serif;
-  font-size: 15px;
-  margin-left: 5%;
-  margin-top: 50px;
-
-}
-
-.main-container {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8vw;
-  margin: 40px auto;
-  padding: 0 5%;
-}
-
-.contact-form {
-  flex: 1;
-  min-width: 300px;
-  margin: 0;
-  padding: 0;
-}
-
-.labeltext {
-  font-family: 'Varela Round', sans-serif;
-  font-size: 16px;
-  font-weight: bold;
-  display: block;
-  margin-bottom: 6px;
-}
-
-textarea, input[type="text"], input[type="email"], select {
-  width: 100%;
-  height: 59px;
-  font-size: 16px;
-  padding: 0 16px;
-  border-radius: 8px;
-  border: 2px solid #333;
-  background-color: white;
-  margin-bottom: 20px;
-}
-
-#message {
-  width: 100%;
-  height: 246px;
-  font-size: 16px;
-  padding: 14px 16px;
-  border-radius: 8px;
-  border: 2px solid #333;
-  background-color: white;
-  margin-bottom: 25px;
-  vertical-align: top;
-}
-
-#submit-button button {
-  width: 100%;
-  max-width: 251px;
-  height: 63px;
-  background-color: #9B1B30;
-  color: white;
-  font-family: 'Varela Round', sans-serif;
-  font-size: 18px;
-  border-radius: 8px;
-}
-
-.side-boxes {
-  display: flex;
-  flex-direction: column;
-  flex: 0 1 569px;
-  width: 100%;
-  max-width: 569px;
-  margin-left: 0;
-  padding: 45px 43px 26px;
-  background-color: rgba(248, 248, 255, 0.5);
-  border-radius: 24px;
-}
-
-#emergency-number {
-  background: white;
-  font-family: 'Varela Round', sans-serif;
-  width: 100%;
-  min-height: 88px;
-  font-size: 15px;
-  padding: 10px 15px;
-  border-radius: 8px;
-  border: 2px dashed #333;
-  margin: 0 0 30px 0;
-  display: flex;
-  align-items: center;
-}
-
-#other-ways {
-  background-color: #9B1B30;
-  color: white;
-  font-family: 'Varela Round', sans-serif;
-  width: 100%;
-  min-height: 169px;
-  font-size: 13px;
-  padding: 15px;
-  border-radius: 5px;
-  margin: 0 0 27px 0;
-}
-
-#office-map {
-  width: 100%;
-  height: 273px;
-  border-radius: 8px;
-  margin: 0;
-  display: block;
-  margin-bottom: 20px;
-  object-fit: cover;
+  margin: 0 0 8px;
+  font-size: 37px;
+  line-height: 48px;
+  font-weight: 700;
 }
 
 .form-row {
   display: flex;
-  gap: 38px;
+  gap: 5.5%;
   align-items: flex-start;
 }
 
@@ -189,50 +83,182 @@ textarea, input[type="text"], input[type="email"], select {
   width: 100%;
 }
 
+.labeltext {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 15.5px;
+  line-height: 21px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  height: 43px;
+  padding: 0 20px;
+  font-family: inherit;
+  font-size: 15.5px;
+  color: #000;
+  background-color: #ffffff;
+  border: 2px solid #000;
+  border-radius: 10px;
+  outline: none;
+}
+
+select {
+  appearance: none;
+  font-size: 14px;
+}
+
+select:invalid {
+  color: #aaaaaa;
+}
+
+select option {
+  color: #000;
+}
+
+.subject-group {
+  margin-top: 25px;
+}
+
+.subject-group .labeltext {
+  margin-bottom: 11px;
+}
+
+.message-group {
+  margin-top: 31px;
+}
+
+.message-group .labeltext {
+  padding-left: 6px;
+  margin-bottom: 6px;
+}
+
+#message {
+  height: 246px;
+  padding: 14px 20px;
+  resize: none;
+}
+
+#submit-button {
+  margin: 19px 0 0 6px;
+}
+
+#submit-button button {
+  width: 170px;
+  height: 43px;
+  background-color: #BA1B29;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#submit-button button:hover {
+  background-color: #a21723;
+}
+
+.split-right {
+  background: linear-gradient(90deg, #A2B0CD 0%, #CFA4A2 100%);
+  padding: 41px 12.3% 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.28);
+}
+
+.info-card h3 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.info-card p {
+  margin: 0;
+}
+
+#emergency-number {
+  padding: 18px 29px;
+}
+
+#emergency-number p {
+  margin: 8px 0 0 2px;
+  font-size: 16.5px;
+  line-height: 24px;
+}
+
+#emergency-number strong {
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+#other-ways {
+  margin-top: 33px;
+  padding: 16px 19px 32px;
+}
+
+#other-ways p {
+  margin-top: 7px;
+  font-size: 15.5px;
+  line-height: 27px;
+}
+
+#office-map-card {
+  margin: 33px -6px 0 6px;
+  padding: 16px 14px 13px;
+}
+
+.map-frame {
+  height: 223px;
+  margin-top: 8px;
+  padding: 3px 4px 7px 5px;
+  border: 2px solid #000;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+#office-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 @media (max-width: 768px) {
-  .main-container {
-    flex-direction: column;
-    margin: 50px 20px;
-    padding: 0 10px;
-    gap: 20px;
+  .split {
+    grid-template-columns: 1fr;
   }
 
-  .contact-form,
-  .side-boxes {
-    width: 100%;
-    max-width: 100%;
-    flex: none;
+  .split-left {
+    padding: 30px 20px 40px;
+  }
+
+  .split-right {
+    padding: 40px 20px 50px;
   }
 
   .form-row {
     flex-direction: column;
-    gap: 0;
+    gap: 25px;
   }
 
-  #contactus {
-    margin: 40px 20px 0;
-    padding: 0 10px;
+  #office-map-card {
+    margin-left: 0;
+    margin-right: 0;
   }
 
   nav a {
     margin-left: 15px;
   }
-}
-
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-#contactus,
-.main-container {
-  width: 100%;
-}
-
-footer {
-  position: static;
-  margin-top: auto;
-  flex-shrink: 0;
-  width: 100%;
 }
