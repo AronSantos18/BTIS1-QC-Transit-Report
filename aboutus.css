@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -10,19 +12,20 @@ body {
   margin: 0;
   color: #243447;
   background: #f5f7fa;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 
 .header {
   background: #1B3A57;
 }
+
 .navbar .nav-link.active {
-    color: #87CEEB !important;
-    font-weight: bold;
+  color: #87CEEB !important;
+  font-weight: bold;
 }
 
 .header .navbar-brand,
-.header .nav-link{
+.header .nav-link {
   color: #F1FAEE;
 }
 
@@ -33,10 +36,6 @@ body {
 .header .nav-link:hover {
   color: #A8DADC;
 }
-
-footer,
-
-
 
 .logo-container {
   display: flex;
@@ -192,7 +191,6 @@ nav a:focus-visible {
 #join #join-links {
   font-weight: bold;
   text-align: center;
-  
 }
 
 #join-links a {
@@ -201,9 +199,7 @@ nav a:focus-visible {
   text-underline-offset: 3px;
 }
 
-
 @media (max-width: 768px) {
- 
   nav strong {
     justify-content: center;
     gap: 16px;
@@ -237,7 +233,7 @@ nav a:focus-visible {
     padding: 40px 24px;
   }
 
-  #join  {
+  #join {
     padding: 48px 24px;
   }
 }
@@ -250,4 +246,19 @@ nav a:focus-visible {
   nav a {
     font-size: 12px;
   }
+}
+
+#aboutus,
+.info-row,
+#join {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 1s ease-out, transform 0.7s ease-out;
+}
+
+#aboutus.visible,
+.info-row.visible,
+#join.visible {
+  opacity: 1;
+  transform: translateX(-40px);
 }
