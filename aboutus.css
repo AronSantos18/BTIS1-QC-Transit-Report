@@ -313,3 +313,46 @@ nav a:focus-visible {
     line-height: 1.8;
     background-color: white;
 }
+.footer {
+    background: #153c77;
+    color: white;
+    padding: 15px 0 !important;
+    height: auto;
+    min-height: 85px;
+    width: 100%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #A9D6E5;
+    text-decoration: underline;
+}
+
+.footer-links span {
+    color: white;
+}
+.footer p {
+    color: white;
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    text-align: center !important;
+    width: 100%;
+    margin: 0 0 8px 0;
+}
