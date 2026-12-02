@@ -38,7 +38,7 @@ body {
   background:
     linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
     url("https://www.dmcihomes.com/uploads/optimized/A-bird-s-eye-view-of-the-MRT-7-Tandang-Sora-Station-under-construction-along-Commonwealth-Avenue-in-Quezon-City-just-steps-from-The-Erin-Heights-taken-in-February-2025-68a2e4ff1244a.png") center / cover no-repeat;
-  min-height: 500px;
+  min-height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
