@@ -15,7 +15,7 @@ body {
 }
 
 .header {
-  background: #153c77;
+  background: #1B3A57;
   min-height: 46px;
 }
 
@@ -62,7 +62,6 @@ body {
     line-height: 1.8;
 }
 
-/* BUTTON */
 .report-btn {
     background: #bd1e2d;
     color: white;
@@ -243,7 +242,7 @@ body {
 }
 
 .footer {
-    background: #153c77;
+    background: #1B3A57;
     color: white;
     text-align: center;
     padding: 15px 0 !important;
