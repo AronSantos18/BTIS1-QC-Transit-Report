@@ -58,14 +58,12 @@
         <select id="selection-type" name="incident-type" required>
           <option value="" disabled selected>Select Incident Type...</option>
 
-          <!-- Safety & Security -->
           <optgroup label="Safety & Security">
             <option value="accident">Accident / Collision</option>
             <option value="crime">Crime-Related (e.g., theft, holdup)</option>
             <option value="disruptive-behavior">Disruptive / Aggressive Behavior</option>
           </optgroup>
 
-          <!-- Service & Operations -->
           <optgroup label="Service & Operations">
             <option value="delay">Delay / Trip Interruption</option>
             <option value="overcharging">Overcharging / Fare Dispute</option>
@@ -76,7 +74,6 @@
 
         <br>
 
-        <!-- Transportation Type -->
         <label class="labeltext" for="transportation">Form Of Transportation</label>
         <select id="transportation" name="vehicle-type" required>
           <option value="" disabled selected>Select Transportation...</option>
@@ -91,7 +88,6 @@
         </select>
           
 
-          <!-- Location -->
         <label class="labeltext" for="location"> Location Of Incident </label>
           <select id="location" name="location" required>
             <option value="" disabled selected>Select Location...</option>
@@ -258,7 +254,6 @@
             </optgroup>
         </select>
 
-        <!-- Date and Time -->
         <form>
         <label class="labeltext" for="date_time">Date and Time Of Incident</label>
         <br>
@@ -266,7 +261,6 @@
         </div>
 
         <div class="right">
-        <!-- Photo Evidence -->
         <form>
         <label class="labeltext" for="photo_evidence">Photo Evidence</label>
         <br>
@@ -276,14 +270,12 @@
           <label for="no-photo">no photo available</label>
         </div>
 
-        <!-- Photo Evidence -->
         <form>
         <label class="labeltext" for="photo_evidence">Describe What Happened</label>
     
         ​<textarea class="labeltext" rows="10" cols="50"></textarea>
 
     </div>
-      <!-- Submit -->
         <form>
         <br>
         <div class="submit-wrap">
@@ -294,6 +286,18 @@
    </div>
   
    <div class="bottom-box"> </div>
+
+          <footer class="footer">
+
+        <p>© 2026 QC Safety. All Rights Reserved.</p>
+
+        <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <span>|</span>
+            <a href="contactus.html">Contact Us</a>
+        </div>
+
+    </footer>
 
    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="incidentreport.js"></script>
