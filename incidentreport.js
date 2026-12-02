@@ -178,30 +178,16 @@ document.addEventListener("DOMContentLoaded", () => {
 	}
 });
 
-const incidentDate = document.getElementById("date_time");
+const incidentDate = document.getElementById("incident_date");
 
-function setDateLimits() {
+function setMaxDate() {
     const today = new Date();
 
-    const maxDate = new Date(today);
-    maxDate.setHours(23, 59, 0, 0);
+    const year = today.getFullYear();
+    const month = String(today.getMonth() + 1).padStart(2, '0');
+    const day = String(today.getDate()).padStart(2, '0');
 
-    const minDate = new Date(today);
-    minDate.setDate(minDate.getDate() - 7);
-    minDate.setHours(0, 0, 0, 0);
-
-    function formatDate(date) {
-        const year = date.getFullYear();
-        const month = String(date.getMonth() + 1).padStart(2, '0');
-        const day = String(date.getDate()).padStart(2, '0');
-        const hours = String(date.getHours()).padStart(2, '0');
-        const minutes = String(date.getMinutes()).padStart(2, '0');
-
-        return `${year}-${month}-${day}T${hours}:${minutes}`;
-    }
-
-    incidentDate.min = formatDate(minDate);
-    incidentDate.max = formatDate(maxDate);
+    incidentDate.max = `${year}-${month}-${day}T23:59`;
 }
 
-setDateLimits();
+setMaxDate();
