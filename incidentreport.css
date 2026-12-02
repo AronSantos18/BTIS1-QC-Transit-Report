@@ -150,7 +150,7 @@ textarea {
 
 .bottom-box {
   padding: 16px 10px;
-  background-color: #1B3A57;
+  background-color: transparent;
   border: none;
   width: 100%;
   box-sizing: border-box;
@@ -215,4 +215,47 @@ input[type="file"].input-error::file-selector-button {
   .panel {
     width: 100%;
   }
+}
+.footer {
+    background-color: #153c77;
+    color: white;
+    padding: 15px 0;
+    min-height: 85px;
+    width: 100%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #A9D6E5;
+    text-decoration: underline;
+}
+
+.footer-links span {
+    color: white;
+}
+
+.footer p {
+    color: white;
+    margin: 0 0 8px;
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
 }
